@@ -1,0 +1,44 @@
+TITLE
+Tagsmith: NFC Reader & Writer
+
+SHORT DESCRIPTION
+Read, write & copy NFC tags: links, Wi-Fi, contacts. Works with NTAG215 & more
+
+FULL DESCRIPTION
+Tagsmith reads and writes NFC tags. Hold a tag to the back of your phone to see what's on it: links, text, Wi-Fi logins, contact cards and more, with a button to open, join or save each one. Write your own tags in a few taps: a Wi-Fi tag for guests, a contact tag for your business card, a link for a poster or a product. Every feature is free: no subscription, no account and no limit on how many tags you write. One small banner keeps it that way.
+
+READ ANY NFC TAG
+• See every record on a tag: links, text, Wi-Fi networks, contacts, phone numbers, emails, text messages, places and app links
+• Open a link, join a Wi-Fi network or add a contact with one tap
+• Tag details: chip type (NTAG213, NTAG215, NTAG216 and others), memory used, ID and whether it can still be written
+
+WRITE YOUR OWN TAGS
+• Links, text, Wi-Fi (WPA2/WPA3, WEP or open), contact cards, phone, email, places and apps
+• See how much of the tag's memory your content will take before you write
+• Write the same content to many tags in a row
+• Lock a tag so it can never be changed, with a clear warning first
+• Copy a tag: read one, write the same records to another
+• Erase a tag to start again
+
+SAVED AND HISTORY
+• Save the tags you write often and write them again any time
+• Every tag you've read, in your history
+
+GOOD FOR
+• Wi-Fi tags for guests, Airbnbs, cafés and offices
+• Contact tags and digital business cards
+• Links on posters, menus, products and displays
+• Labels for shelves, boxes and equipment
+
+PRIVATE BY DESIGN
+• No account and no sign-up; we run no server
+• What you read and write stays on your phone
+
+Needs a phone with NFC. A free NFC reader, NFC writer and NFC tag tool.
+
+CATEGORY
+Tools
+
+CONTACT
+Website: https://anuragstpl.github.io/tagsmith/
+Privacy policy: https://anuragstpl.github.io/tagsmith/privacy/
