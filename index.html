@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="dark" />
+    <title>Tagsmith</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- READ ------------------------------------------------------------------ -->
+      <section id="tab-read" class="tab" aria-label="Read">
+        <header class="top">
+          <div class="brand">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="8" fill="#3ee6b0"/><path d="M9 9c3 3 3 7 0 10M13 7c4.5 4 4.5 10 0 14M17 9.5c2 2.6 2 6.4 0 9" stroke="#0e1417" stroke-width="2.2" stroke-linecap="round"/></svg>
+            <span>Tagsmith</span>
+          </div>
+          <span id="nfc-badge" class="badge"><span class="dot"></span><span id="nfc-badge-text">NFC</span></span>
+        </header>
+        <div class="scroll" id="read-body"></div>
+      </section>
+
+      <!-- WRITE ----------------------------------------------------------------- -->
+      <section id="tab-write" class="tab" aria-label="Write" hidden>
+        <header class="top">
+          <h1>Write a tag</h1>
+          <span id="w-size" class="mono muted"></span>
+        </header>
+        <div class="scroll">
+          <div id="w-types" class="types" role="radiogroup" aria-label="What to write"></div>
+          <div id="w-form" class="card form"></div>
+          <div class="switches">
+            <button class="switch-row" id="sw-many" role="switch" aria-checked="false">
+              <span><b>Write to many tags</b><small>Keep writing until you stop</small></span><span class="sw"><span></span></span>
+            </button>
+            <button class="switch-row" id="sw-lock" role="switch" aria-checked="false">
+              <span><b>Lock tag after writing</b><small class="danger">Permanent: it can't be changed later</small></span><span class="sw"><span></span></span>
+            </button>
+          </div>
+          <div class="w-actions">
+            <button id="w-save" class="ghost-btn">Save for later</button>
+            <button id="w-go" class="mint-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7c3 3 3 7 0 10M12 4c5 4.5 5 11.5 0 16"/></svg>
+              Write to a tag
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SAVED ----------------------------------------------------------------- -->
+      <section id="tab-saved" class="tab" aria-label="Saved" hidden>
+        <header class="top"><h1>Saved</h1></header>
+        <div class="scroll" id="saved-body"></div>
+      </section>
+
+      <!-- HISTORY --------------------------------------------------------------- -->
+      <section id="tab-history" class="tab" aria-label="History" hidden>
+        <header class="top">
+          <h1>History</h1>
+          <button id="h-clear" class="text-btn">Clear</button>
+        </header>
+        <div class="scroll" id="history-body"></div>
+      </section>
+
+      <nav class="nav" aria-label="Main">
+        <button class="nav-btn" data-tab="read" aria-current="page">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 7c3 3 3 7 0 10M12 4c5 4.5 5 11.5 0 16"/></svg>Read
+        </button>
+        <button class="nav-btn" data-tab="write">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Write
+        </button>
+        <button class="nav-btn" data-tab="saved">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Saved
+        </button>
+        <button class="nav-btn" data-tab="history">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>History
+        </button>
+      </nav>
+
+      <div id="hold" class="hold" hidden>
+        <div class="hold-card" role="dialog" aria-modal="true" aria-labelledby="hold-title">
+          <div class="rings" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+          <h2 id="hold-title">Hold a tag to your phone</h2>
+          <p id="hold-text">Keep it still against the back until it's written.</p>
+          <p id="hold-count" class="mono"></p>
+          <button id="hold-cancel" class="ghost-btn">Cancel</button>
+        </div>
+      </div>
+
+      <div id="scrim" class="scrim" hidden></div>
+      <div id="sheet" class="sheet" role="dialog" aria-modal="true" hidden></div>
+      <div id="toast" class="toast" role="status" hidden></div>
+    </div>
+  </body>
+</html>
