@@ -1,0 +1,600 @@
+2026-12-25 06:23:07.012 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=54] WebResourceLoader::WebResourceLoader
+2026-12-25 06:23:07.012 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=33] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:23:07.012 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=33] WebResourceLoader::didReceiveResource
+2026-12-25 06:23:07.012 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=33 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=58] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=58 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=58] WebLoaderStrategy::scheduleLoad: URL will be loaded as data
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=0, frameID=0, resourceID=0] WebResourceLoader::WebResourceLoader
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36733]: [webPageID=49] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=1, new=0, old=1)
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layout] WebContent[36733]: [pageID=49, frameID=4294967299, isMainFrame=1] LocalFrameView::fireLayoutRelatedMilestonesIfNeeded: Firing first visually non-empty layout milestone on the main frame
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layout] WebContent[36733]: [webFrameID=4294967299, webPageID=49] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstLayoutForFrame
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layout] WebContent[36733]: [webFrameID=4294967299, webPageID=49] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstLayout, DidFirstVisuallyNonEmptyLayout)
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layout] WebContent[36733]: [webFrameID=4294967299, webPageID=49] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstVisuallyNonEmptyLayoutForFrame
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layout] WebContent[36733]: [webFrameID=4294967299, webPageID=49] WebLocalFrameLoaderClient::completePageTransitionIfNeeded: dispatching didCompletePageTransition
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=32] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=32] WebResourceLoader::didReceiveResource
+2026-12-25 06:23:07.018 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=32 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:07.021 Df Tagsmith[36654:1b878] [com.apple.WebKit:Loading] 0x102f59c18 - [pageProxyID=48, webPageID=49, PID=36733] WebPageProxy::didFinishDocumentLoadForFrame: frameID=4294967299, isMainFrame=1
+2026-12-25 06:23:07.023 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layout] WebContent[36733]: [webFrameID=4294967299, webPageID=49] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstMeaningfulPaint)
+2026-12-25 06:23:07.036 Df Tagsmith[36654:1b8fc] [com.apple.CoreAnalytics:client] WebContent[36733] No XPC connection in Simulator
+2026-12-25 06:23:07.039 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=58 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:07.052 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webFrameID=25769803777, webPageID=49] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 06:23:07.052 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webFrameID=25769803778, webPageID=49] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-25 06:23:07.052 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=53] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 06:23:07.052 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=53] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 06:23:07.052 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=53 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:07.053 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=89] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:23:07.053 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=89 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:23:07.053 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] [0x132fa8f00] activating connection: mach=true listener=false peer=false name=com.apple.ScreenTimeAgent
+2026-12-25 06:23:07.053 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=89] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:23:07.053 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=89] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:23:07.053 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=89] WebResourceLoader::WebResourceLoader
+2026-12-25 06:23:07.055 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=54] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 06:23:07.055 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=54] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 06:23:07.056 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=54 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:07.058 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x132c01000 (pageProxyID=48) -[WKWebView _didCommitLayerTree:] - received a commit (2) while deferring visible content rect updates (dynamicViewportUpdateMode 0, resetViewStateAfterTransactionID 2, sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-25 06:23:07.059 Df Tagsmith[36654:1b878] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 06:23:07.059 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x132c01000 (pageProxyID=48) -[WKWebView _updateVisibleContentRects:] - performing first visible content rect update after deferring updates
+2026-12-25 06:23:07.060 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=89] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:23:07.060 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=89] WebResourceLoader::didReceiveResource
+2026-12-25 06:23:07.060 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=89 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:07.061 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49 frameID=4294967299 isMainFrame=1] FrameLoader::setState: main frame load completed
+2026-12-25 06:23:07.061 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]: Memory usage info dump at MainFrameLoadCompleted:
+2026-12-25 06:23:07.061 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   page_count: 1
+2026-12-25 06:23:07.061 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   backforward_cache_page_count: 0
+2026-12-25 06:23:07.061 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   document_count: 3
+2026-12-25 06:23:07.061 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   javascript_gc_heap_capacity_mb: 8
+2026-12-25 06:23:07.061 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   javascript_gc_heap_extra_memory_size_mb: 0
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   internal_mb: 40
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   compressed_mb: 0
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   phys_footprint_mb: 42
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   resident_size_mb: 179
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]:   virtual_size_mb: 418714
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: ProgressTracker::progressCompleted: frameID 4294967299, value 0.812841, tracked frames 1, originating frameID 4294967299, isMainLoad 1
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: ProgressTracker::finalProgressComplete: value 0.812841, tracked frames 0, originating frameID 4294967299, isMainLoad 1, isMainLoadProgressing 0
+2026-12-25 06:23:07.062 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49 frameID=4294967299 isMainFrame=1] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-25 06:23:07.064 Df Tagsmith[36654:1b878] [com.apple.WebKit:Loading] 0x102f59c18 - [pageProxyID=48, webPageID=49, PID=36733] WebPageProxy::didFinishLoadForFrame: frameID=4294967299, isMainFrame=1
+2026-12-25 06:23:07.064 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e1301c0 - NavigationState will release its process network assertion soon because the page load completed
+2026-12-25 06:23:07.064 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e00c0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.064 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0120 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.064 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e01e0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.065 Df Tagsmith[36654:1b8ce] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x132e85440>
+2026-12-25 06:23:07.065 Df Tagsmith[36654:1b8ce] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 06:23:07.065 Df Tagsmith[36654:1b8ce] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 06:23:07.065 Df Tagsmith[36654:1b8ce] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x132e9a440>
+2026-12-25 06:23:07.068 Df Tagsmith[36654:1b8ce] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x132e9a440>
+2026-12-25 06:23:07.068 Df Tagsmith[36654:1b8ce] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x132f6f0c0>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 1480 (elapsed = 0).
+2026-12-25 06:23:07.068 Df Tagsmith[36654:1b8cf] [com.apple.CFNetwork:Default] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 06:23:07.070 Df Tagsmith[36654:1b8cf] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 06:23:07.070 Df Tagsmith[36654:1b8cf] [com.apple.CFNetwork:Default] Connection 5: enabling TLS
+2026-12-25 06:23:07.070 Df Tagsmith[36654:1b8cf] [com.apple.CFNetwork:Default] Connection 5: starting, TC(0x0)
+2026-12-25 06:23:07.070 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5 618C2EA4-24A9-4299-BDE8-BE5734875E49 Hostname#29bfc4d5:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{06DC70F9-9C08-4524-B711-8245C3B92DDF}{(null)}{Y}{2}{0x0} (private), proc: 4D84C353-4510-3358-A7DA-ED618B257EA5, delegated upid: 0] start
+2026-12-25 06:23:07.070 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5 Hostname#29bfc4d5:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 06:23:07.071 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5 Hostname#29bfc4d5:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 8ED9A0D1-5C93-43AB-B92F-65D77571E37E
+2026-12-25 06:23:07.071 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5 Hostname#29bfc4d5:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 06:23:07.071 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5] reporting state preparing
+2026-12-25 06:23:07.071 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.071 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.071 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e00c0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.071 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.072 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.072 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5 Hostname#29bfc4d5:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.001s
+2026-12-25 06:23:07.072 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.073 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.073 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0120 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.073 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e01e0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.074 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1 Hostname#29bfc4d5:443 initial path ((null))] event: path:start @0.003s
+2026-12-25 06:23:07.074 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1 Hostname#29bfc4d5:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.003s, uuid: 8ED9A0D1-5C93-43AB-B92F-65D77571E37E
+2026-12-25 06:23:07.074 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1 Hostname#29bfc4d5:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.003s
+2026-12-25 06:23:07.074 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1.1 Hostname#29bfc4d5:443 initial path ((null))] event: path:start @0.003s
+2026-12-25 06:23:07.075 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1.1 Hostname#29bfc4d5:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.004s, uuid: 7E1DA4AE-2A98-4029-BDC5-CFF1DBD7ABC5
+2026-12-25 06:23:07.076 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.005s
+2026-12-25 06:23:07.078 Df Tagsmith[36654:1b8cf] [com.apple.CFNetwork:Default] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> setting up Connection 5
+2026-12-25 06:23:07.078 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#7de56126:443
+2026-12-25 06:23:07.078 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#d642377e:443
+2026-12-25 06:23:07.078 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#8eec7e44:443
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#fa7f23c0:443
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#120d9f39:443
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#c42421b3:443
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#5c22dbca:443
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#b94928fd:443
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1.1 Hostname#29bfc4d5:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.008s
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1.1.1 IPv4#7de56126:443 initial path ((null))] event: path:start @0.008s
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1.1.1 IPv4#7de56126:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.008s, uuid: 367F39FC-DAE6-447F-B136-E230182D3D94
+2026-12-25 06:23:07.079 Df Tagsmith[36654:1b8cf] [com.apple.network:quic] quic_conn_initialize_inner [C5.1.1.1:2] [-9131d6e4f3a9f76c] created QUIC connection (spin bit disabled)
+2026-12-25 06:23:07.080 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C5.1.1.1 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.009s
+2026-12-25 06:23:07.081 Df Tagsmith[36654:1b8cf] [com.apple.network:quic] quic_crypto_new_flow [C5.1.1.1:2] [-9131d6e4f3a9f76c] TLS stream is: [C6]
+2026-12-25 06:23:07.081 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C6 347F9CE5-FCE5-43FB-8191-E9E2F8D2B108 IPv4#7de56126:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{06DC70F9-9C08-4524-B711-8245C3B92DDF}{(null)}{Y}{2}{0x0} (private), proc: 4D84C353-4510-3358-A7DA-ED618B257EA5, delegated upid: 0] start
+2026-12-25 06:23:07.081 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C6 IPv4#7de56126:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 06:23:07.081 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C6 IPv4#7de56126:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 367F39FC-DAE6-447F-B136-E230182D3D94
+2026-12-25 06:23:07.081 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C6 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 06:23:07.081 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state preparing
+2026-12-25 06:23:07.082 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_flow_connected [C6 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:23:07.082 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] [C6 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.000s
+2026-12-25 06:23:07.082 Df Tagsmith[36654:1b8cf] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C6:1][0x132eae5e0] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 06:23:07.082 Df Tagsmith[36654:1b8cf] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C6:1][0x132eae5e0] Client handshake started
+2026-12-25 06:23:07.082 Df Tagsmith[36654:1b8cf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS client enter_early_data
+2026-12-25 06:23:07.082 Df Tagsmith[36654:1b8cf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS client read_server_hello
+2026-12-25 06:23:07.082 Df Tagsmith[36654:1b8cf] [com.apple.network:connection] nw_socket_handle_socket_event [C5.1.1.1:2] Socket received CONNECTED event
+2026-12-25 06:23:07.094 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 06:23:07.094 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 06:23:07.095 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 06:23:07.107 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 06:23:07.107 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 06:23:07.107 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 06:23:07.107 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C6:1][0x132eae5e0] Performing external trust evaluation
+2026-12-25 06:23:07.108 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.108 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.108 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.108 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C6:1][0x132eae5e0] Asyncing for external verify block
+2026-12-25 06:23:07.109 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 5: asked to evaluate TLS Trust
+2026-12-25 06:23:07.109 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> auth completion disp=1 cred=0x0
+2026-12-25 06:23:07.109 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x102ddba80) No pending evals, starting
+2026-12-25 06:23:07.109 A  Tagsmith[36654:1b8e2] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:23:07.110 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132faa300] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:23:07.111 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x102ddba80) Completed async eval kickoff
+2026-12-25 06:23:07.114 E  Tagsmith[36654:1b9f7] [com.apple.locationd.Core:Core] {"msg":"file does not exist... clearing", "file":/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, "error":Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.CoreMotion.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSURL=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed%20Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSUnderlyingError=0x132f1f870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}}
+2026-12-25 06:23:07.116 Df Tagsmith[36654:1b8cf] [com.apple.securityd:trust] (Trust 0x102ddba80) trustd returned 4
+2026-12-25 06:23:07.116 Df Tagsmith[36654:1b8cf] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 06:23:07.116 Df Tagsmith[36654:1b8cf] [com.apple.securityd:trust] (Trust 0x102ddb900) No pending evals, starting
+2026-12-25 06:23:07.117 A  Tagsmith[36654:1b8cf] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:23:07.117 Df Tagsmith[36654:1b8cf] [com.apple.xpc:connection] [0x132faa1c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:23:07.118 A  Tagsmith[36654:1b9f7] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 06:23:07.118 Df Tagsmith[36654:1b8cf] [com.apple.securityd:trust] (Trust 0x102ddb900) Completed async eval kickoff
+2026-12-25 06:23:07.118 Df Tagsmith[36654:1b8cf] [com.apple.xpc:connection] [0x132faa300] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:07.123 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x102ddb900) trustd returned 4
+2026-12-25 06:23:07.124 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 5: TLS Trust result 0
+2026-12-25 06:23:07.124 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSwapping] 0x10e0b4230 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled because process swap on navigation is disabled
+2026-12-25 06:23:07.124 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C6:1][0x132eae5e0] Returning from external verify block with result: true
+2026-12-25 06:23:07.124 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C6:1][0x132eae5e0] Certificate verification result: OK
+2026-12-25 06:23:07.125 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 06:23:07.126 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 06:23:07.126 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 06:23:07.126 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 06:23:07.129 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 06:23:07.130 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.130 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.130 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.130 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.130 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.130 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS 1.3 client done
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS client finish_client_handshake
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] 0x132fa1b88 - PageConfiguration::delaysWebProcessLaunchUntilFirstLoad() -> false because of associated processPool value
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x132eae5e0] Client handshake state: TLS client done
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C6:1][0x132eae5e0] Client handshake done
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] 0x132e00a08 - WebProcessPool::createWebPage: Not delaying WebProcess launch
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] 0x10e0d1200 - [PID=0] WebProcessProxy::constructor:
+2026-12-25 06:23:07.131 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.131 Df Tagsmith[36654:1b878] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Bundle/Application/1ED1C772-10B5-4184-BE5D-CA427F7465B7/Tagsmith.app'
+2026-12-25 06:23:07.132 Df Tagsmith[36654:1b878] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 06:23:07.132 Df Tagsmith[36654:1b878] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Data/Application/AD76567B-E7B5-4C6D-8384-6799A48178B5/Library/WebKit/com.anuragstpl.tagsmith/WebsiteData/MediaKeys/v1'
+2026-12-25 06:23:07.132 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0420 - [PID=0, throttler=0x10e0d1290] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-25 06:23:07.132 Df Tagsmith[36654:1b878] [com.apple.WebKit:Loading] 0x102f5b118 - [pageProxyID=1518, webPageID=1519, PID=0] WebPageProxy::constructor, site isolation enabled 0
+2026-12-25 06:23:07.133 Df Tagsmith[36654:1b878] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::PlaybackSessionManagerProxy(2364881243)
+2026-12-25 06:23:07.133 Df Tagsmith[36654:1b878] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::VideoPresentationManagerProxy(2364881243)
+2026-12-25 06:23:07.133 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] 0x10e0d1200 - [PID=0] WebProcessProxy::addExistingWebPage: webPage=0x102f5b118, pageProxyID=1518, webPageID=1519
+2026-12-25 06:23:07.133 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSwapping] 0x10e0b4230 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled by client
+2026-12-25 06:23:07.134 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] Created visibility propagation interaction <_UIVisibilityPropagationInteraction: 0x102e43b40> for process with PID=36699
+2026-12-25 06:23:07.135 Df Tagsmith[36654:1b8ce] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 6C79760A-7E5A-45E0-B2AA-7C9DE988CEED])
+2026-12-25 06:23:07.137 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.144 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.145 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C6:1][0x132eae5e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(49ms) flight_time(25ms) rtt(12ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:23:07.145 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C6 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:23:07.145 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C6 IPv4#7de56126:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.063s
+2026-12-25 06:23:07.145 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state ready
+2026-12-25 06:23:07.145 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132faa1c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:07.158 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=100] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:23:07.162 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_pmtud_restart [C5.1.1.1:2] [-f131d6e4f3a9f76c] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 06:23:07.165 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_crypto_tls_ready_inner [C5.1.1.1:2] [-f131d6e4f3a9f76c] QUIC connection established in 84.042 ms, RTT 10.538 ms
+2026-12-25 06:23:07.165 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C5.1.1.1 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:23:07.165 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5.1.1.1 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.094s
+2026-12-25 06:23:07.165 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C5.1.1.1 IPv4#7de56126:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-1176545329)
+2026-12-25 06:23:07.165 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5.1.1.1 IPv4#7de56126:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.094s
+2026-12-25 06:23:07.165 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5.1.1 Hostname#29bfc4d5:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.094s
+2026-12-25 06:23:07.165 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5.1 Hostname#29bfc4d5:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.094s
+2026-12-25 06:23:07.166 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C5 IPv4#7de56126:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 06:23:07.166 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5 IPv4#7de56126:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.095s
+2026-12-25 06:23:07.166 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5] reporting state ready
+2026-12-25 06:23:07.167 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x102ee1000 - WKApplicationStateTrackingView: View with page [0x102f59c18, pageProxyID=48] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 06:23:07.167 E  Tagsmith[36654:1b8e2] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x102e8fc00:socket
+2026-12-25 06:23:07.167 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_path_event_block_invoke [C5.1.1.1:2] [-f131d6e4f3a9f76c] path 30df0ccd430b8a88 over en0 received event established
+2026-12-25 06:23:07.167 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=100] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:23:07.167 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate_primary [C5.1.1.1:2] [-f131d6e4f3a9f76c] promoted path 0x102d95340 over en0 to primary
+2026-12-25 06:23:07.167 Df Tagsmith[36654:1b8e2] [com.apple.network:] nw_protocol_instance_report_ready [C5.1.1.1:2] Calling notify with interface en0 for flow_registration 367BBC00-C46B-4675-B0F2-A52D4670A7A6
+2026-12-25 06:23:07.167 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x132c01000 (pageProxyID=48) -[WKWebView _endLiveResize]
+2026-12-25 06:23:07.169 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5.1.1.1 IPv4#7de56126:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.098s, uuid: 367F39FC-DAE6-447F-B136-E230182D3D94
+2026-12-25 06:23:07.169 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5.1.1 Hostname#29bfc4d5:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.098s, uuid: 7E1DA4AE-2A98-4029-BDC5-CFF1DBD7ABC5
+2026-12-25 06:23:07.169 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5.1 Hostname#29bfc4d5:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.098s, uuid: 8ED9A0D1-5C93-43AB-B92F-65D77571E37E
+2026-12-25 06:23:07.169 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5 IPv4#7de56126:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.098s, uuid: 8ED9A0D1-5C93-43AB-B92F-65D77571E37E
+2026-12-25 06:23:07.169 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_stream_create_inbound [C5.1.1.1:2] [-f131d6e4f3a9f76c] creating inbound stream 3
+2026-12-25 06:23:07.170 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.172 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.172 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.172 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C6:1][0x132eae5e0] Asyncing for session update block
+2026-12-25 06:23:07.172 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.172 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.174 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.174 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C6:1][0x132eae5e0] Asyncing for session update block
+2026-12-25 06:23:07.174 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C6:1][0x132eae5e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(49ms) flight_time(25ms) rtt(12ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:23:07.174 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C6 IPv4#7de56126:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:23:07.177 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate [C5.1.1.1:2] [-f131d6e4f3a9f76c] evaluating path migration
+2026-12-25 06:23:07.177 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C5.1.1.1:2] [-f131d6e4f3a9f76c] path 30df0ccd430b8a88 state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 06:23:07.177 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate [C5.1.1.1:2] [-f131d6e4f3a9f76c] current path is usable, no strong fallback or we are probing
+2026-12-25 06:23:07.178 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C6:1][0x132eae5e0] Returning from session update block
+2026-12-25 06:23:07.178 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C6:1][0x132eae5e0] Returning from session update block
+2026-12-25 06:23:07.178 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 5: connected successfully
+2026-12-25 06:23:07.178 E  Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C5] Connection has no local endpoint
+2026-12-25 06:23:07.178 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 5: TLS handshake complete
+2026-12-25 06:23:07.179 E  Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C5] Connection has no local endpoint
+2026-12-25 06:23:07.179 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 5: ready C(N) E(N)
+2026-12-25 06:23:07.183 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x10e0c8220 - ApplicationStateTracker: add observers for scene
+2026-12-25 06:23:07.183 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x102ee1000 - WKApplicationStateTrackingView: View with page [0x102f59c18, pageProxyID=48] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 06:23:07.184 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x132c01000 (pageProxyID=48) -[WKWebView _endLiveResize]
+2026-12-25 06:23:07.184 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x1370b98f0>
+2026-12-25 06:23:07.184 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5] event: client:connection_reused @0.113s
+2026-12-25 06:23:07.184 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x132e9a440>
+2026-12-25 06:23:07.184 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x132e9a440>
+2026-12-25 06:23:07.184 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x13708d280>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1480 (elapsed = 0).
+2026-12-25 06:23:07.186 Df Tagsmith[36654:1b8cf] [com.apple.CFNetwork:Default] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 06:23:07.187 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0510 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.188 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> now using Connection 5
+2026-12-25 06:23:07.190 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.191 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.193 Df Tagsmith[36654:1b8e2] [com.apple.cfnetwork:h3stream] 0x102d97d58 ID=0 Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> sent request, body N 0
+2026-12-25 06:23:07.193 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 06:23:07.193 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 7: enabling TLS
+2026-12-25 06:23:07.193 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 7: starting, TC(0x0)
+2026-12-25 06:23:07.194 Df Tagsmith[36654:1b8d1] [com.apple.network:path] nw_path_libinfo_path_check [8C252064-9332-4CD4-A901-EE563B6AF3B6 Hostname#73659b79:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: satisfied (Path is satisfied), interface: en0
+2026-12-25 06:23:07.195 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7 A4AB041E-F43A-40BF-86BE-846EA9A5E937 Hostname#5a9e647b:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{06DC70F9-9C08-4524-B711-8245C3B92DDF}{(null)}{Y}{2}{0x0} (private), proc: 4D84C353-4510-3358-A7DA-ED618B257EA5, delegated upid: 0] start
+2026-12-25 06:23:07.195 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7 Hostname#5a9e647b:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 06:23:07.195 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7 Hostname#5a9e647b:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 95548077-F139-4989-979C-00B8F4DF934F
+2026-12-25 06:23:07.195 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7 Hostname#5a9e647b:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 06:23:07.200 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C7] reporting state preparing
+2026-12-25 06:23:07.203 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7 Hostname#5a9e647b:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.007s
+2026-12-25 06:23:07.203 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1 Hostname#5a9e647b:443 initial path ((null))] event: path:start @0.008s
+2026-12-25 06:23:07.203 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1 Hostname#5a9e647b:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.008s, uuid: 95548077-F139-4989-979C-00B8F4DF934F
+2026-12-25 06:23:07.203 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1 Hostname#5a9e647b:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.008s
+2026-12-25 06:23:07.204 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1 Hostname#5a9e647b:443 initial path ((null))] event: path:start @0.008s
+2026-12-25 06:23:07.204 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1 Hostname#5a9e647b:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.008s, uuid: 44D7326B-D2B2-454E-A285-1152D73196CF
+2026-12-25 06:23:07.204 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1 Hostname#5a9e647b:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.009s
+2026-12-25 06:23:07.205 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> setting up Connection 7
+2026-12-25 06:23:07.205 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_endpoint_resolver_update [C7.1.1 Hostname#5a9e647b:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#2071f164:443
+2026-12-25 06:23:07.205 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1 Hostname#5a9e647b:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.010s
+2026-12-25 06:23:07.206 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1.1 IPv4#2071f164:443 initial path ((null))] event: path:start @0.011s
+2026-12-25 06:23:07.207 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1.1 IPv4#2071f164:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.011s, uuid: D4929DC2-5F5D-4457-B949-7A5539652563
+2026-12-25 06:23:07.209 Df Tagsmith[36654:1b878] [com.apple.WebKit:Loading] 0x102f59c18 - [pageProxyID=48, webPageID=49, PID=36733] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.189 firstMeaningfulPaint=0.224 domContentLoaded=0.189 loadEvent=0.232 subresourcesFinished=0.232
+2026-12-25 06:23:07.209 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0510 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.209 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0570 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.210 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0600 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.210 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0660 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.210 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_conn_initialize_inner [C7.1.1.1:2] [-a5247f9f32a7f400] created QUIC connection (spin bit enabled)
+2026-12-25 06:23:07.211 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e06c0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.211 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0720 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.211 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1.1 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.015s
+2026-12-25 06:23:07.212 Df Tagsmith[36654:1b878] [com.apple.WebKit:ViewState] 0x102f59c18 - [pageProxyID=48, webPageID=49, PID=36733] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 06:23:07.212 Df Tagsmith[36654:1b878] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 06:23:07.212 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0780 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.212 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e07e0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.213 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.213 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.215 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.216 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.216 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.217 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.218 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.218 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.218 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.218 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.218 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.220 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0570 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.220 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0600 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.220 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0660 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.220 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e06c0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.220 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0720 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.220 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.220 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.222 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.224 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0780 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.224 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e07e0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.225 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_crypto_new_flow [C7.1.1.1:2] [-a5247f9f32a7f400] TLS stream is: [C8]
+2026-12-25 06:23:07.225 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C8 A6FF3905-ED83-4019-8386-921A8813CE20 IPv4#2071f164:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{06DC70F9-9C08-4524-B711-8245C3B92DDF}{(null)}{Y}{2}{0x0} (private), proc: 4D84C353-4510-3358-A7DA-ED618B257EA5, delegated upid: 0] start
+2026-12-25 06:23:07.225 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C8 IPv4#2071f164:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 06:23:07.226 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C8 IPv4#2071f164:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: D4929DC2-5F5D-4457-B949-7A5539652563
+2026-12-25 06:23:07.226 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C8 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.001s
+2026-12-25 06:23:07.226 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C8] reporting state preparing
+2026-12-25 06:23:07.226 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C8 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:23:07.226 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C8 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.001s
+2026-12-25 06:23:07.228 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C8:1][0x132eaf9e0] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 06:23:07.228 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C8:1][0x132eaf9e0] Client handshake started
+2026-12-25 06:23:07.229 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS client enter_early_data
+2026-12-25 06:23:07.230 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS client read_server_hello
+2026-12-25 06:23:07.233 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_socket_handle_socket_event [C7.1.1.1:2] Socket received CONNECTED event
+2026-12-25 06:23:07.234 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_stream_create_inbound [C5.1.1.1:2] [-f131d6e4f3a9f76c] creating inbound stream 7 (out of order)
+2026-12-25 06:23:07.235 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_stream_create_inbound [C5.1.1.1:2] [-f131d6e4f3a9f76c] creating inbound stream 11
+2026-12-25 06:23:07.255 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 06:23:07.255 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 06:23:07.255 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 06:23:07.256 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 06:23:07.268 Df Tagsmith[36654:1b8e2] [com.apple.cfnetwork:h3stream] 0x102d97d58 ID=0 Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> received response, status 200 content K
+2026-12-25 06:23:07.268 A  Tagsmith[36654:1b8e2] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 06:23:07.270 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132fa8a00] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:23:07.275 Df Tagsmith[36654:1b8fc] [com.apple.Accessibility:AXCommon] WebContent[36733] Read Per-App on Init: Smart invert = (null)
+2026-12-25 06:23:07.277 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132fa8a00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:07.277 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> response ended
+2026-12-25 06:23:07.277 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C5] event: client:connection_idle @0.206s
+2026-12-25 06:23:07.277 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> done using Connection 5
+2026-12-25 06:23:07.277 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 06:23:07.277 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 06:23:07.278 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C8:1][0x132eaf9e0] Performing external trust evaluation
+2026-12-25 06:23:07.278 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.278 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.278 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.278 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C8:1][0x132eaf9e0] Asyncing for external verify block
+2026-12-25 06:23:07.278 Df Tagsmith[36654:1b8d3] [com.apple.CFNetwork:Summary] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> summary for task success {transaction_duration_ms=208, response_status=200, connection=5, protocol="h3", domain_lookup_duration_ms=3, connect_duration_ms=86, secure_connection_duration_ms=84, private_relay=false, request_start_ms=119, request_duration_ms=4, response_start_ms=188, response_duration_ms=19, request_bytes=1528, request_throughput_kbps=2891, response_bytes=367, response_throughput_kbps=152, cache_hit=false}
+2026-12-25 06:23:07.278 Df Tagsmith[36654:1b8d3] [com.apple.CFNetwork:Default] Task <400F50A6-0AFE-476C-A238-24795E74BB4A>.<1> finished successfully
+2026-12-25 06:23:07.278 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 06:23:07.279 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x132f6f0c0>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 1480 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x132e85440>
+2026-12-25 06:23:07.279 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x132e9a440> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x132f6f0c0>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 1480 (elapsed = 0))
+2026-12-25 06:23:07.279 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 7: asked to evaluate TLS Trust
+2026-12-25 06:23:07.279 Df Tagsmith[36654:1b8d1] [com.apple.CFNetwork:Default] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> auth completion disp=1 cred=0x0
+2026-12-25 06:23:07.279 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x1370f89c0) No pending evals, starting
+2026-12-25 06:23:07.280 A  Tagsmith[36654:1b8e2] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:23:07.280 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132fa8a00] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:23:07.280 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x1370f89c0) Completed async eval kickoff
+2026-12-25 06:23:07.284 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x1370f89c0) trustd returned 4
+2026-12-25 06:23:07.284 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 06:23:07.284 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x1370f8600) No pending evals, starting
+2026-12-25 06:23:07.284 A  Tagsmith[36654:1b8e2] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:23:07.284 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132e957c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:23:07.292 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x1370f8600) Completed async eval kickoff
+2026-12-25 06:23:07.293 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132fa8a00] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:07.293 Df Tagsmith[36654:1b8e2] [com.apple.securityd:trust] (Trust 0x1370f8600) trustd returned 4
+2026-12-25 06:23:07.293 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 7: TLS Trust result 0
+2026-12-25 06:23:07.293 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C8:1][0x132eaf9e0] Returning from external verify block with result: true
+2026-12-25 06:23:07.293 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C8:1][0x132eaf9e0] Certificate verification result: OK
+2026-12-25 06:23:07.293 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 06:23:07.293 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 06:23:07.295 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 06:23:07.295 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 06:23:07.295 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 06:23:07.295 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.295 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.295 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.295 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.296 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.296 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.296 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS 1.3 client done
+2026-12-25 06:23:07.296 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS client finish_client_handshake
+2026-12-25 06:23:07.296 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C8:1][0x132eaf9e0] Client handshake state: TLS client done
+2026-12-25 06:23:07.297 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C8:1][0x132eaf9e0] Client handshake done
+2026-12-25 06:23:07.298 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.299 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.299 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.299 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C8:1][0x132eaf9e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(70ms) flight_time(27ms) rtt(26ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:23:07.300 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C8 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:23:07.301 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C8 IPv4#2071f164:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.075s
+2026-12-25 06:23:07.301 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C8] reporting state ready
+2026-12-25 06:23:07.302 Df Tagsmith[36654:1b8e2] [com.apple.xpc:connection] [0x132e957c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:07.302 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_pmtud_restart [C7.1.1.1:2] [-e5247f9f32a7f400] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 06:23:07.302 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_crypto_tls_ready_inner [C7.1.1.1:2] [-e5247f9f32a7f400] QUIC connection established in 78.387 ms, RTT 7.638 ms
+2026-12-25 06:23:07.302 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C7.1.1.1 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:23:07.302 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1.1 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.107s
+2026-12-25 06:23:07.302 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C7.1.1.1 IPv4#2071f164:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-1176545329)
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1.1 IPv4#2071f164:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.107s
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1 Hostname#5a9e647b:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.107s
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1 Hostname#5a9e647b:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.107s
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C7 IPv4#2071f164:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7 IPv4#2071f164:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.107s
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C7] reporting state ready
+2026-12-25 06:23:07.303 E  Tagsmith[36654:1b8e2] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x1370e1000:socket
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_path_event_block_invoke [C7.1.1.1:2] [-e5247f9f32a7f400] path 3fd3865d53110d48 over en0 received event established
+2026-12-25 06:23:07.303 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate_primary [C7.1.1.1:2] [-e5247f9f32a7f400] promoted path 0x137108700 over en0 to primary
+2026-12-25 06:23:07.304 Df Tagsmith[36654:1b8e2] [com.apple.network:] nw_protocol_instance_report_ready [C7.1.1.1:2] Calling notify with interface en0 for flow_registration 51B72F7C-2F6B-44F4-9703-EE0BFF0C1627
+2026-12-25 06:23:07.304 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1.1 IPv4#2071f164:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.108s, uuid: D4929DC2-5F5D-4457-B949-7A5539652563
+2026-12-25 06:23:07.304 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1.1 Hostname#5a9e647b:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.109s, uuid: 44D7326B-D2B2-454E-A285-1152D73196CF
+2026-12-25 06:23:07.304 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7.1 Hostname#5a9e647b:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.109s, uuid: 95548077-F139-4989-979C-00B8F4DF934F
+2026-12-25 06:23:07.304 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7 IPv4#2071f164:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.109s, uuid: 95548077-F139-4989-979C-00B8F4DF934F
+2026-12-25 06:23:07.305 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_stream_create_inbound [C7.1.1.1:2] [-e5247f9f32a7f400] creating inbound stream 3
+2026-12-25 06:23:07.305 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate [C7.1.1.1:2] [-e5247f9f32a7f400] evaluating path migration
+2026-12-25 06:23:07.305 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C7.1.1.1:2] [-e5247f9f32a7f400] path 3fd3865d53110d48 state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 06:23:07.305 Df Tagsmith[36654:1b8e2] [com.apple.network:quic] quic_migration_evaluate [C7.1.1.1:2] [-e5247f9f32a7f400] current path is usable, no strong fallback or we are probing
+2026-12-25 06:23:07.307 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.307 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.307 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.307 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C8:1][0x132eaf9e0] Asyncing for session update block
+2026-12-25 06:23:07.307 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.308 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyAttributes
+2026-12-25 06:23:07.308 A  Tagsmith[36654:1b8e2] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:23:07.309 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C8:1][0x132eaf9e0] Asyncing for session update block
+2026-12-25 06:23:07.309 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C8:1][0x132eaf9e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(70ms) flight_time(27ms) rtt(26ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:23:07.309 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_flow_connected [C8 IPv4#2071f164:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:23:07.313 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=100] WebResourceLoader::didFinishResourceLoad: (length=2337202)
+2026-12-25 06:23:07.313 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36719]: [pageID=34, frameID=4294967298, resourceID=100 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:07.313 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 7: connected successfully
+2026-12-25 06:23:07.313 E  Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C7] Connection has no local endpoint
+2026-12-25 06:23:07.313 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 7: TLS handshake complete
+2026-12-25 06:23:07.313 E  Tagsmith[36654:1b8e2] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C7] Connection has no local endpoint
+2026-12-25 06:23:07.313 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Connection 7: ready C(N) E(N)
+2026-12-25 06:23:07.315 Df Tagsmith[36654:1b8e2] [com.apple.network:connection] [C7] event: client:connection_reused @0.119s
+2026-12-25 06:23:07.315 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> now using Connection 7
+2026-12-25 06:23:07.316 Df Tagsmith[36654:1b8e2] [com.apple.cfnetwork:h3stream] 0x137109f98 ID=0 Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> sent request, body N 0
+2026-12-25 06:23:07.316 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C8:1][0x132eaf9e0] Returning from session update block
+2026-12-25 06:23:07.316 Df Tagsmith[36654:1b8e2] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C8:1][0x132eaf9e0] Returning from session update block
+2026-12-25 06:23:07.378 Df Tagsmith[36654:1b8d1] [com.apple.network:quic] quic_stream_create_inbound [C7.1.1.1:2] [-e5247f9f32a7f400] creating inbound stream 7 (out of order)
+2026-12-25 06:23:07.379 Df Tagsmith[36654:1b8d1] [com.apple.network:quic] quic_stream_create_inbound [C7.1.1.1:2] [-e5247f9f32a7f400] creating inbound stream 11
+2026-12-25 06:23:07.384 Df Tagsmith[36654:1b8d1] [com.apple.cfnetwork:h3stream] 0x137109f98 ID=0 Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> received response, status 200 content K
+2026-12-25 06:23:07.384 A  Tagsmith[36654:1b8d1] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 06:23:07.384 Df Tagsmith[36654:1b8d1] [com.apple.xpc:connection] [0x132e957c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:23:07.392 Df Tagsmith[36654:1b8d1] [com.apple.xpc:connection] [0x132e957c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:07.392 Df Tagsmith[36654:1b8d1] [com.apple.CFNetwork:Default] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> response ended
+2026-12-25 06:23:07.392 Df Tagsmith[36654:1b8d1] [com.apple.network:connection] [C7] event: client:connection_idle @0.197s
+2026-12-25 06:23:07.392 Df Tagsmith[36654:1b8d1] [com.apple.CFNetwork:Default] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> done using Connection 7
+2026-12-25 06:23:07.394 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Summary] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> summary for task success {transaction_duration_ms=205, response_status=200, connection=7, protocol="h3", domain_lookup_duration_ms=1, connect_duration_ms=92, secure_connection_duration_ms=78, private_relay=false, request_start_ms=126, request_duration_ms=0, response_start_ms=194, response_duration_ms=9, request_bytes=1407, request_throughput_kbps=24411, response_bytes=325, response_throughput_kbps=281, cache_hit=false}
+2026-12-25 06:23:07.394 Df Tagsmith[36654:1b8e2] [com.apple.CFNetwork:Default] Task <A60674A6-BF81-410C-9E9F-7930B228D439>.<2> finished successfully
+2026-12-25 06:23:07.394 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 3
+2026-12-25 06:23:07.395 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Ending task with identifier 3 and description: <_UIBackgroundTaskInfo: 0x13708d280>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1480 (elapsed = 1), _expireHandler: <__NSMallocBlock__: 0x1370b98f0>
+2026-12-25 06:23:07.395 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x132e9a440> (used by background task with identifier 3: <_UIBackgroundTaskInfo: 0x13708d280>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1480 (elapsed = 1))
+2026-12-25 06:23:07.395 Df Tagsmith[36654:1b878] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x132e9a440> for task identifier: 3
+2026-12-25 06:23:07.420 Df Tagsmith[36654:1b878] [com.apple.WebKit:Loading] 0x102f5a318 - [pageProxyID=33, webPageID=34, PID=36719] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.134 firstMeaningfulPaint=0.147 domContentLoaded=0.135 loadEvent=0.135 subresourcesFinished=1.101
+2026-12-25 06:23:07.432 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e00c0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.439 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.442 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36733] 0x1089f4008 - [webPageID=49] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.447 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e00c0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.572 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36719] 0x1089d0008 - [webPageID=34] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.663 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0150 - [PID=36719, throttler=0x10e0d0710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.721 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e00c0 - [PID=36719, throttler=0x10e0d0710] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.724 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36719] 0x1089d0008 - [webPageID=34] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:23:07.755 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [pageID=34, frameID=4294967298, resourceID=104] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:23:07.756 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36719]: [pageID=34, frameID=4294967298, resourceID=104 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:23:07.756 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=104] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:23:07.756 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=104] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:23:07.756 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=104] WebResourceLoader::WebResourceLoader
+2026-12-25 06:23:07.756 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Process] WebContent[36719] 0x1089d0008 - [webPageID=34] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:23:07.756 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e00c0 - [PID=36719, throttler=0x10e0d0710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:23:07.758 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e1300e0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 06:23:07.758 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 36698
+2026-12-25 06:23:07.758 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0240 - [PID=36698, throttler=0x10e0d0150] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 06:23:07.837 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=104] WebResourceLoader::didReceiveResponse: (httpStatusCode=400)
+2026-12-25 06:23:07.837 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=104] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:23:07.837 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36719]: [webPageID=34, frameID=4294967298, resourceID=104] WebResourceLoader::didFinishResourceLoad: (length=283)
+2026-12-25 06:23:07.837 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36719]: [pageID=34, frameID=4294967298, resourceID=104 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:08.447 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=133] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:23:08.447 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=133 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:23:08.447 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=133] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:23:08.447 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=133] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:23:08.447 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=133] WebResourceLoader::WebResourceLoader
+2026-12-25 06:23:08.484 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=133] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:23:08.484 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=133] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:23:08.484 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Network] WebContent[36733]: [webPageID=49, frameID=4294967299, resourceID=133] WebResourceLoader::didFinishResourceLoad: (length=42)
+2026-12-25 06:23:08.484 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ResourceLoading] WebContent[36733]: [pageID=49, frameID=4294967299, resourceID=133 SubResourceLoader::didFinishLoading
+2026-12-25 06:23:08.945 Df Tagsmith[36654:1b8ce] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.WebContent([app<com.anuragstpl.tagsmith((null))>:36654])>{vt hash: 71395982}[uuid:6C79760A-7E5A-45E0-B2AA-7C9DE988CEED]{definition:com.apple.WebKit.WebContent[extension][client]}:36778]
+2026-12-25 06:23:08.961 Df Tagsmith[36654:1b8ce] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 6C79760A-7E5A-45E0-B2AA-7C9DE988CEED]) pid: 36778.
+2026-12-25 06:23:08.961 Df Tagsmith[36654:1b8d2] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 06:23:08.962 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] [0x132e957c0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:23:09.305 Df Tagsmith[36654:1b878] (WebKit) WebContent[36778] Installed launch log hook
+2026-12-25 06:23:09.307 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] 0x10e0d1200 - [PID=36778] WebProcessProxy::didFinishLaunching:
+2026-12-25 06:23:09.307 F  Tagsmith[36654:1b878] [com.apple.WebKit:Process] WebContent process (0x10e0d1200) took 2.175823 seconds to launch
+2026-12-25 06:23:09.307 A  Tagsmith[36654:1b878] (libsystem_trace.dylib) Activity for state dumps
+2026-12-25 06:23:09.307 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::didConnectToProcess
+2026-12-25 06:23:09.307 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=1, backgroundActivities=2)
+2026-12-25 06:23:09.307 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 06:23:09.307 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1200 - [PID=36778] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-25 06:23:09.308 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1200 - [PID=36778] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-25 06:23:09.308 Df Tagsmith[36654:1b8d2] [com.apple.WebKit:ProcessSuspension] 0x10e164480 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Foreground Assertion' for process with PID=36778
+2026-12-25 06:23:09.308 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] 0x10e144190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x10e0d1200) state = 1 has connection = 1 XPC endpoint message = 0x102de8b00
+2026-12-25 06:23:09.308 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] WebContent[36778] [0x105109590] invalidated after the last release of the connection object
+2026-12-25 06:23:09.308 Sd Tagsmith[36654:0] (21AB2359-DEEC-3444-94FE-B7257E43BE34) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-25 06:23:09.309 Sd Tagsmith[36654:0] (7D813155-8C9C-3F02-B5AA-234349C93FF6) TCC Authorization Cache
+{
+    kTCCServiceUserTracking =     {
+        "<Credential (0x102ef72c0) | Requestor>" = "<Authorization Record (0x132d41080) | Service: kTCCServiceUserTracking, AuthRight: Unknown, Reason: None, Version: 1, >";
+    };
+}
+2026-12-25 06:23:09.310 Df Tagsmith[36654:1b8d2] [com.apple.WebKit:ProcessSuspension] 0x10e164480 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:23:09.311 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] WebContent[36778] [0x10510d320] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:23:09.313 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e0420 - [PID=36778, throttler=0x10e0d1290] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-25 06:23:09.313 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=2)
+2026-12-25 06:23:09.314 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 06:23:09.314 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1200 - [PID=36778] WebProcessProxy::didChangeThrottleState: type=1
+2026-12-25 06:23:09.314 Df Tagsmith[36654:1b8d2] [com.apple.WebKit:ProcessSuspension] 0x10e164540 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Background Assertion' for process with PID=36778
+2026-12-25 06:23:09.314 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1200 - [PID=36778] WebProcessProxy::didChangeThrottleState(Background) Taking background assertion for network process
+2026-12-25 06:23:09.314 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e144190 - NetworkProcessProxy::getNetworkProcessConnection: Taking a background assertion because web process pid 36778 (core identifier 7) is requesting a connection
+2026-12-25 06:23:09.314 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] WebContent[36778] getNetworkProcessConnection: Request connection for core identifier 7
+2026-12-25 06:23:09.316 Df Tagsmith[36654:1b8d2] [com.apple.WebKit:ProcessSuspension] 0x10e164540 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:23:09.316 Df Tagsmith[36654:1b878] [com.apple.WebKit:Loading] WebContent[36778] Received Launch Services database
+2026-12-25 06:23:09.327 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] WebContent[36778] 0x111060100 - [sessionID=1] WebProcess::initializeLogForwarding: Debug logging enabled: 0
+2026-12-25 06:23:09.327 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] WebContent[36778] WebProcess::platformInitializeWebProcess
+2026-12-25 06:23:09.329 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] WebContent[36778] [0x10510ec60] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-25 06:23:09.329 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] WebContent[36778] [0x10510ec60] Connection returned listener port: 0x3b0f
+2026-12-25 06:23:09.329 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] WebContent[36778] [0x10510eda0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:23:09.329 Df Tagsmith[36654:1b878] [com.apple.xpc:connection] WebContent[36778] [0x108580000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x10510ec60.peer[36778].0x108580000
+2026-12-25 06:23:09.336 Df Tagsmith[36654:1b878] [com.apple.Accessibility:AXSupportCommon] WebContent[36778] Application accessibility enabled: 0, (
+	0   libAccessibility.dylib              0x0000000192a7d6d4 _AXSApplicationAccessibilitySetEnabled + 80
+	1   WebKit                              0x000000018e85517c _ZN6WebKit10WebProcess28platformInitializeWebProcessERNS_28WebProcessCreationParametersE + 2196
+	2   WebKit                              0x000000018ea4ba0c _ZN6WebKit10WebProcess20initializeWebProcessEONS_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEE + 188
+	3   WebKit                              0x000000018e399bdc _ZN3IPC18handleMessageAsyncIN8Messages10WebProcess20InitializeWebProcessENS_10ConnectionEN6WebKit10WebProcessES6_FvONS5_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEEEEEvRT0_RNS_7DecoderEPT1_MT2_T3_ + 228
+	4   WebKit                              0x000000018ee1a098 _ZN3IPC10Connection15dispatchMessageEN3WTF9UniqueRefINS_7DecoderEEE + 620
+	5   WebKit                              0x000000018ee357e0 _Z<…>
+2026-12-25 06:23:09.336 Df Tagsmith[36654:1b878] [com.apple.Accessibility:AXSupportCommon] WebContent[36778] Stored App AX setting: 0
+2026-12-25 06:23:09.338 Df Tagsmith[36654:1b878] [com.apple.Accessibility:AXSupportCommon] WebContent[36778] AXS AccessibilityEnabled: (app ax: 0), ax settings: 0, cached: 0
+2026-12-25 06:23:09.339 Df Tagsmith[36654:1b8d2] [com.apple.xpc:connection] [0x132e957c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:09.360 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e130150 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 06:23:09.360 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 36719
+2026-12-25 06:23:09.360 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e03f0 - [PID=36719, throttler=0x10e0d0710] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(1, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1200 - [PID=36778] WebProcessProxy::sendPrepareToSuspend: isSuspensionImminent=0
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b878] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(1521)::hideContentUntilPendingUpdate
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:RemoteLayerBuffers] WebContent[36778]: [renderingBackend=10] Created rendering backend for pageProxyID=1518, webPageID=1519
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778]: [sessionID=1] WebProcess::prepareToSuspend: isSuspensionImminent=0, remainingRunTime=0.000309s
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778]: [sessionID=1] WebProcess::freezeAllLayerTrees: WebProcess is freezing all layer trees
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778]: [webPageID=1519] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=4, new=4, old=0)
+2026-12-25 06:23:09.390 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778]: [sessionID=1] WebProcess::destroyRenderingResources: took 0.04ms
+2026-12-25 06:23:09.391 E  Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778] 0x111060100 - [sessionID=1] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778]: [sessionID=1] WebProcess::markAllLayersVolatile:
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layers] WebContent[36778]: [webPageID=1519] WebPage::markLayersVolatile
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:Layers] WebContent[36778] 0x108640008 - [webPageID=1519] WebPage::markLayersVolatile: Succeeded in marking layers as volatile
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778] 0x111060100 - [sessionID=1] WebProcess::markAllLayersVolatile: Successfuly marked layers as volatile for webPageID=1519
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778]: [sessionID=1] WebProcess::prepareToSuspend: Process is ready to suspend
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::processReadyToSuspend: Updating process assertion to allow suspension
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::setThrottleState: Updating process assertion type to 0 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Suspended
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::clearAssertion:
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] 0x10e0d1200 - [PID=36778] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b8d2] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=36778
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1200 - [PID=36778] WebProcessProxy::didChangeThrottleState: type=0
+2026-12-25 06:23:09.391 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1200 - [PID=36778] WebProcessProxy::didChangeThrottleState(Suspended) Release all assertions for network process
+2026-12-25 06:23:09.392 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778] 0x111060100 - [sessionID=1] WebProcess::releaseMemory: BEGIN
+2026-12-25 06:23:09.393 Df Tagsmith[36654:1b8d2] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:23:09.399 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:MemoryPressure] WebContent[36778] Memory pressure relief: Total: res = 12763136/11681792/-1081344, res+swap = 14440768/13359424/-1081344
+2026-12-25 06:23:09.399 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:ProcessSuspension] WebContent[36778] 0x111060100 - [sessionID=1] WebProcess::releaseMemory: END
+2026-12-25 06:23:09.400 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0d1290 - [PID=36778] ProcessThrottler::clearAssertion: Releasing near-suspended assertion
+2026-12-25 06:23:09.400 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e164600 - ~ProcessAssertion: Releasing process assertion 'WebProcess NearSuspended Assertion' for process with PID=36778
+2026-12-25 06:23:09.400 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Suspended assertion for process with PID=0 was invalidated
+2026-12-25 06:23:09.843 Df Tagsmith[36654:1b8fc] [com.apple.Accessibility:AXCommon] WebContent[36778] Read Per-App on Init: Smart invert = (null)
+2026-12-25 06:23:10.066 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e1301c0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 06:23:10.066 Df Tagsmith[36654:1b878] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 36733
+2026-12-25 06:23:10.066 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e0e05d0 - [PID=36733, throttler=0x10e0d0cd0] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 06:23:10.316 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e164480 - ~ProcessAssertion: Releasing process assertion 'WebProcess Foreground Assertion' for process with PID=36778
+2026-12-25 06:23:10.316 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Foreground assertion for process with PID=0 was invalidated
+2026-12-25 06:23:10.393 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x10e164540 - ~ProcessAssertion: Releasing process assertion 'WebProcess Background Assertion' for process with PID=36778
+2026-12-25 06:23:10.394 Df Tagsmith[36654:1b878] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+2026-12-25 06:23:14.757 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36698]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 20699840 bytes of memory after the page load.
+2026-12-25 06:23:15.792 Df Tagsmith[36654:1b8ce] [com.apple.xpc:connection] [0x132e95680] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:15.796 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36698] [0x108a88140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:15.797 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36719] [0x108a24000] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:15.798 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36733] [0x108a40140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:16.353 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36719]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 48061248 bytes of memory after the page load.
+2026-12-25 06:23:17.063 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 39787136 bytes of memory after the page load.
+2026-12-25 06:23:17.899 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36698] [0x108a88140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:17.899 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36698] [0x108a88140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:17.900 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36719] [0x108a24000] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:17.901 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36719] [0x108a24000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:17.901 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36733] [0x108a40140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:17.901 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36733] [0x108a40140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:17.905 Df Tagsmith[36654:1bec0] [com.apple.xpc:connection] [0x132e95680] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:17.905 Df Tagsmith[36654:1bec0] [com.apple.xpc:connection] [0x132e95680] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:19.759 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36698]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.5% CPU after the page load.
+2026-12-25 06:23:21.358 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36719]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.1% CPU after the page load.
+2026-12-25 06:23:22.065 Df Tagsmith[36654:1b8fc] [com.apple.WebKit:PerformanceLogging] WebContent[36733]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.1% CPU after the page load.
+2026-12-25 06:23:24.502 Df Tagsmith[36654:1b8ce] [com.apple.xpc:connection] [0x132e95680] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:24.513 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36698] [0x108a88140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:24.514 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36719] [0x108a24000] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:24.514 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36733] [0x108a40140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:23:26.847 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36719] [0x108a24000] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:26.847 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36719] [0x108a24000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:26.848 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36698] [0x108a88140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:26.848 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36698] [0x108a88140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:26.849 Df Tagsmith[36654:1b8ce] [com.apple.xpc:connection] [0x132e95680] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:26.849 Df Tagsmith[36654:1b8ce] [com.apple.xpc:connection] [0x132e95680] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:23:26.857 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36733] [0x108a40140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:23:26.857 Df Tagsmith[36654:1b8fc] [com.apple.xpc:connection] WebContent[36733] [0x108a40140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
