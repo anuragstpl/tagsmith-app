@@ -1,0 +1,6 @@
+{
+  "com.apple.developer.nfc.readersession.formats": [
+    "NDEF",
+    "TAG"
+  ]
+}
