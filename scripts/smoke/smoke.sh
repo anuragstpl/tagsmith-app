@@ -2,7 +2,7 @@
 # Smoke test on an emulator (which has no NFC chip): the no-NFC screen, then tag reads and
 # writes fed through the same code the native NFC events use, records, saving, history.
 PKG=com.anuragstpl.tagsmith
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-no-nfc
 connect
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'

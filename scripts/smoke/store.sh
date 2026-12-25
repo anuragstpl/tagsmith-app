@@ -2,8 +2,8 @@
 # Store screenshots (1080x1920). The emulator has no NFC chip, so tag reads and writes are
 # fed through the same code the native NFC events use.
 PKG=com.anuragstpl.tagsmith
-source "$(dirname "$0")/head.sh"
-source "$(dirname "$0")/store-head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
+source "$(dirname "$0")/${STORE_HEAD:-store-head.sh}"
 store_setup
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'
 INP='const set=(id,v)=>{const e=document.getElementById(id); e.value=v; e.dispatchEvent(new Event("input",{bubbles:true}));};'
